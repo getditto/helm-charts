@@ -25,7 +25,7 @@
   {{ end -}}
 
   {{- if and (hasKey $appValues "nameOverride") $appValues.nameOverride -}}
-    {{- $app = $appValues.nameOverride -}}
+    {{- $app := $appValues.nameOverride -}}
   {{ end -}}
 ---
 apiVersion: cloud.app.ditto.live/v1alpha2
@@ -51,9 +51,9 @@ spec:
       topicName: user-consumable-{{ $appValues.id }}
     {{- end }}
     {{- if eq $dest_type "webhook" }}
-      webhook:
-        sourceTopicName: {{ $source_name }}
-        url: {{ $dest.url | quote }}
+    webhook:
+      sourceTopicName: {{ $source_name }}
+      url: {{ $dest.url | quote }}
     {{- end }}
   liveQueryCoreRef:
     name: {{ $appValues.id }}

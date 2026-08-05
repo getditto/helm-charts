@@ -39,7 +39,7 @@ ingress:
           - # -- path.  helm template can be passed.
             path: /_ditto
             # -- ignored if not kubeversion >= 1.14-0
-            pathtype: prefix
+            pathType: prefix
             service:
               # -- overrides the service name reference for this path
               name: ditto-bp-hydra-subscription
@@ -49,7 +49,7 @@ ingress:
           - # -- path.  helm template can be passed.
             path: /
             # -- ignored if not kubeversion >= 1.14-0
-            pathtype: prefix
+            pathType: prefix
             service:
               # -- overrides the service name reference for this path
               name: ditto-bp-hydra-subscription
@@ -72,8 +72,8 @@ ingress:
 kafka:
   enabled: true
   strimzi:
-    kafkaVersion: 3.3.2
-    interBrokerProtocolVersion: "3.3"
+    kafkaVersion: 3.8.0
+    interBrokerProtocolVersion: "3.8"
     replicas: 3
     rackAware: false
     autoCreateTopics: false

@@ -91,7 +91,9 @@ kafka:
 
   # disable kafka supporting services that are not required
   strimzi:
-    # interBrokerProtocolVersion: 3.8.0
+    # Set to the previous kafkaVersion before upgrading to allow safe rolling upgrades.
+    # Once all brokers are on the new version, bump this to match kafkaVersion.
+    interBrokerProtocolVersion: "3.8"
     kafkaVersion: 3.8.0
     kafkaExporter:
       enabled: false
@@ -135,7 +137,7 @@ ingress:
           -  # -- path.  helm template can be passed.
             path: /_ditto
             # -- ignored if not kubeversion >= 1.14-0
-            pathtype: prefix
+            pathType: prefix
             service:
               # -- overrides the service name reference for this path
               name: ditto-bp-hydra-subscription
@@ -145,7 +147,7 @@ ingress:
           -  # -- path.  helm template can be passed.
             path: /
             # -- ignored if not kubeversion >= 1.14-0
-            pathtype: prefix
+            pathType: prefix
             service:
               # -- overrides the service name reference for this path
               name: ditto-bp-hydra-subscription
