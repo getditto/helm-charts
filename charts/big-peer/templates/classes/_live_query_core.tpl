@@ -9,7 +9,7 @@
 
   {{- $values := $appValues.liveQuery -}}
   {{- if and (hasKey $appValues "nameOverride") $appValues.nameOverride -}}
-    {{- $app = $appValues.nameOverride -}}
+    {{- $app := $appValues.nameOverride -}}
   {{ end -}}
 
   {{ $id := .Values.id }}
@@ -31,8 +31,8 @@ spec:
     namespace: {{ .Release.Namespace }} 
   description: null
   httpApiServerPoolRef:
-    name: {{ .Release.Name }}hydra-subscription-api
-    namespace: {{.Release.Namespace}}
+    name: {{ .Release.Name }}-hydra-subscription-api
+    namespace: {{ .Release.Namespace }}
   hydraClusterRef:
     name: {{ .Release.Name }}-hydra-store
     namespace: {{ .Release.Namespace }}

@@ -20,7 +20,7 @@
 
   {{- $values := $appValues.liveQuery -}}
   {{- if and (hasKey $appValues "nameOverride") $appValues.nameOverride -}}
-    {{- $app = $appValues.nameOverride -}}
+    {{- $app := $appValues.nameOverride -}}
   {{ end }}
 ---
 apiVersion: cloud.app.ditto.live/v1alpha2
