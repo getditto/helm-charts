@@ -1,18 +1,18 @@
 dependencies:
 - name: hades
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 1.39.2-4b6e4e
 - name: hydra-consul
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 0.1.0
 - name: hydra-store
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 1.39.2-4b6e4e
 - name: hydra-subscription
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 1.39.2-4b6e4e
 - name: service-token-validator
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 0.2.1
 - name: cert-manager
   repository: https://charts.jetstack.io
@@ -24,13 +24,13 @@ dependencies:
   repository: https://getditto.github.io/helm-charts/
   version: 0.4.0
 - name: dummy-auth-webhook
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 0.1.1
 - name: live-query-resource-controller
-  repository: oci://quay.io/ditto-external
+  repository: oci://public.ecr.aws/ditto
   version: 0.1.0-002c59
 - name: kafka
   repository: https://getditto.github.io/helm-charts/
   version: 0.4.0
-digest: sha256:e6e98619c90c8fc94019f15da607903cdd70eec835cd8ba2597e8a4add41b87a
-generated: "2025-03-04T15:14:49.277798+13:00"
+digest: sha256:60a9a1807866f157ae06466768aa2e21b3dd66d46b40bb74ed9c9e49d863dec8
+generated: "2026-12-02T15:48:32.776808-05:00"

@@ -34,31 +34,31 @@ dependencies:
   # Both longhorn and minio are used for storage, longhorn seems to be more robust
   - name: hades
     version: "1.39.2-4b6e4e"
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: hades.enabled
     tags:
       - hades
   - name: hydra-consul
     version: "0.1.0"
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: hydra-consul.enabled
     tags:
       - hydra-consul
   - name: hydra-store
     version: "1.39.2-4b6e4e"
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: hydra-store.enabled
     tags:
       - hydra-store
   - name: hydra-subscription
     version: "1.39.2-4b6e4e"
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: hydra-subscription.enabled
     tags:
       - hydra-subscription
   - name: service-token-validator
     version: "0.2.1"
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: service-token-validator.enabled
     tags:
       - service-token-validator
@@ -82,14 +82,14 @@ dependencies:
     tags:
       - kafka
   - name: dummy-auth-webhook
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: dummy-auth-webhook.enabled
     version: "0.1.1"
     tags:
       - dummy-auth-webhook
   - name: live-query-resource-controller
     alias: live-query
-    repository: "oci://quay.io/ditto-external"
+    repository: "oci://public.ecr.aws/ditto"
     condition: live-query.enabled
     version: "0.1.0-002c59"
     tags:
